@@ -17,10 +17,11 @@ En este nivel a excepción de los nombre de los jefe de proyecto, su fotografía
 Está dividido en tres secciones: **indicadores numéricos; gráficas de evolución, y tablas**.
 * Dentro de los **indicadores númericos**: tenemos el contejo del numero de proyectos en ejecución, el estado de las tareas desde distintas perspectivas (total de tareas, tareas cerrradas, abiertas, no empezadas, retrasadas y no retrasadas); y por último los porcentajes de avance. Son  dos  indicadores, por un lado el porcentaje de avance declarado global y por otro lado el porcentaje de avance consumido real.
 * El **%Avande Declarado** es calculado de manera ponderada, a través los avances registrados en cada una de las tareas por el trabajador que las tienen asignada.  En cambio el **%Avance consumido** es un calculo a partir de las horas declaradas y las horas planificadas. Por lo tanto si "%Avance consumido > Avande Declarado" se está consumiendo más recursos (horas hombre) de lo que se planificó.
+
 <p align="center">
   <img src="https://user-images.githubusercontent.com/63968211/110811827-57ca3e80-8287-11eb-830e-1dbdfa209bd1.jpg" />
 </p>
-![Indicador de Evolucion Objetivo](https://user-images.githubusercontent.com/63968211/110811827-57ca3e80-8287-11eb-830e-1dbdfa209bd1.jpg)
+
 
 * La gráficas de evolución vienen a complementar a los *% de Avance*. Es el mimso indicador pero cambiando de variable una está espresada en terminos monetarios (Euros) y la otra en tiempo.  El valor mínimo del gráfico muestra el valor teórico (el tiempo o los euros que deberiamos llevar consumidos) el valor central que es equivalente al área azul, es la cantidad que llevamos consumida de la magnitud. El número en color dorado representado también por una línea dorada es el valor planificado; y el máximo es la estimación calculada de lo que vamos a necesitar para ejecutar  el resto de las tareas que tenemos en el backlog. Es decir, el máximo de la gráfica nos indica el importe de tiempo o económico al que vamos a llegar si seguimos ejecutando a este ritmo.
 
@@ -31,9 +32,11 @@ Esta tabla está formada por la selección de los nombres y fotografías de los 
 En esta tabla se agrupa la información por proyectos. Horas planificadas, horas consumidas, % Avance declarado y GAP de horas. A parte la primera columna en una clasificación ascendente de los proyectos. Esta variable enumera cada proyecto en un intervalo de 1 a el numero total de proyectos en función a un parámetro que podemos seleccionar a través del desplegable encima de la tabla. 
 Al seleccionar una u otra magnitud ( "%Avance declarado" y "GAP de horas") se clasificarán los proyectos acorde a su estado con esa variable.
 
-![Video2](https://user-images.githubusercontent.com/63968211/110938822-bbf70c00-8334-11eb-87b4-2040443cd12b.gif)
+![Video2]()
 
-
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/63968211/110938822-bbf70c00-8334-11eb-87b4-2040443cd12b.gifg" />
+</p>
 
 ## Nivel 2: Detalle de JP
 ![CMJP_3](https://user-images.githubusercontent.com/63968211/110803511-8e9c5680-827f-11eb-92c6-ee2f25ea0812.jpg)
