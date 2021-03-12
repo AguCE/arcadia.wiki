@@ -31,8 +31,6 @@ Esta tabla está formada por la selección de los nombres y fotografías de los 
 En esta tabla se agrupa la información por proyectos. Horas planificadas, horas consumidas, % Avance declarado y GAP de horas. A parte la primera columna en una clasificación ascendente de los proyectos. Esta variable enumera cada proyecto en un intervalo de 1 a el numero total de proyectos en función a un parámetro que podemos seleccionar a través del desplegable encima de la tabla. 
 Al seleccionar una u otra magnitud ( "%Avance declarado" y "GAP de horas") se clasificarán los proyectos acorde a su estado con esa variable.
 
-![Video2](https://user-images.githubusercontent.com/63968211/110938822-bbf70c00-8334-11eb-87b4-2040443cd12b.gif)
-
 <p align="center">
   <img src="https://user-images.githubusercontent.com/63968211/110938822-bbf70c00-8334-11eb-87b4-2040443cd12b.gif" />
 </p>
