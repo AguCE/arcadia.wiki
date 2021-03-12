@@ -34,7 +34,7 @@ Al seleccionar una u otra magnitud ( "%Avance declarado" y "GAP de horas") se cl
 ![Video2](https://user-images.githubusercontent.com/63968211/110938822-bbf70c00-8334-11eb-87b4-2040443cd12b.gif)
 
 <p align="center">
-  <img src=![Video2](https://user-images.githubusercontent.com/63968211/110938822-bbf70c00-8334-11eb-87b4-2040443cd12b.gif) />
+  <img src="https://user-images.githubusercontent.com/63968211/110938822-bbf70c00-8334-11eb-87b4-2040443cd12b.gif" />
 </p>
 
 
