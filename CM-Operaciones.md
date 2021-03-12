@@ -8,7 +8,9 @@ La tabla de hechos contiene información sobre las tareas y las características
 * Permitir la navegación hacia el detalle (Drill Down) para que el usuario pueda decidir a que nivel quiere mantenerse
 
 ## Nivel 1: Visión General
-Esta pantalla inicial es por la cual se comienza la navegación en el cuadro, y su enfoque es ver la totalidad de la cartetara de proyectos y mostrar indicadores a nivel global.
+
+Esta pantalla inicial es por la cual se comienza la navegación en el cuadro, y su enfoque es ver la totalidad de la cartera de proyectos y mostrar indicadores a nivel global.
+
 [![CMJP_1](https://user-images.githubusercontent.com/63968211/110802861-e2f30680-827e-11eb-8163-fe00419be64a.jpg)](https://www.youtube.com/watch?v=DSZq8_tGM6M "CMO-PB")
 
 
@@ -22,12 +24,12 @@ Está dividido en tres secciones: **indicadores numéricos; gráficas de evoluci
   <img src="https://user-images.githubusercontent.com/63968211/110811827-57ca3e80-8287-11eb-830e-1dbdfa209bd1.jpg" />
 </p>
 
-* La gráficas de evolución vienen a complementar a los *% de Avance*. Es el mimso indicador pero cambiando de variable una está espresada en terminos monetarios (Euros) y la otra en tiempo.  El valor mínimo del gráfico muestra el valor teórico (el tiempo o los euros que deberiamos llevar consumidos) el valor central que es equivalente al área azul, es la cantidad que llevamos consumida de la magnitud. El número en color dorado representado también por una línea dorada es el valor planificado; y el máximo es la estimación calculada de lo que vamos a necesitar para ejecutar  el resto de las tareas que tenemos en el backlog. Es decir, el máximo de la gráfica nos indica el importe de tiempo o económico al que vamos a llegar si seguimos ejecutando a este ritmo.
+* La **gráficas de evolución** vienen a complementar a los *% de Avance*. Es el mimso indicador pero cambiando de variable una está espresada en terminos monetarios (Euros) y la otra en tiempo.  El valor mínimo del gráfico muestra el valor teórico (el tiempo o los euros que deberiamos llevar consumidos) el valor central que es equivalente al área azul, es la cantidad que llevamos consumida de la magnitud. El número en color dorado representado también por una línea dorada es el valor planificado; y el máximo es la estimación calculada de lo que vamos a necesitar para ejecutar  el resto de las tareas que tenemos en el backlog. Es decir, el máximo de la gráfica nos indica el importe de tiempo o económico al que vamos a llegar si seguimos ejecutando a este ritmo.
 
-* Tabla 1: Resumen de jefes de proyecto
+* Tabla 1: **Resumen de jefes de proyecto**
 Esta tabla está formada por la selección de los nombres y fotografías de los jefes de proyecto y los indicadores de resumen calculados en PBI. Podemos ver el numero de proyectos vivos asiganados a cada JP, el coste planificado, el coste estimado para terminar la ejecución del proyecto y el gap entre ambas magnitudes.
 
-* Tabla 2: Resumen de los proyectos
+* Tabla 2: **Resumen de los proyectos**
 En esta tabla se agrupa la información por proyectos. Horas planificadas, horas consumidas, % Avance declarado y GAP de horas. A parte la primera columna en una clasificación ascendente de los proyectos. Esta variable enumera cada proyecto en un intervalo de 1 a el numero total de proyectos en función a un parámetro que podemos seleccionar a través del desplegable encima de la tabla. 
 Al seleccionar una u otra magnitud ( "%Avance declarado" y "GAP de horas") se clasificarán los proyectos acorde a su estado con esa variable.
 
@@ -35,6 +37,8 @@ Al seleccionar una u otra magnitud ( "%Avance declarado" y "GAP de horas") se cl
   <img src="https://user-images.githubusercontent.com/63968211/110938822-bbf70c00-8334-11eb-87b4-2040443cd12b.gif" />
 </p>
 
+
+Este nivel es mandado de manera automática, diariamente a las cuentas de correo designadas como pertinentes (CPO, CEO..). Así conseguimos que a parte de poder acceder al servicio de PowerBI, a estos usuarios les llegue un correo todas la mañanas con un pdf adjunto de este nivel, así como el link al cuadro de mando.
 
 ## Nivel 2: Detalle de JP
 ![CMJP_3](https://user-images.githubusercontent.com/63968211/110803511-8e9c5680-827f-11eb-92c6-ee2f25ea0812.jpg)
