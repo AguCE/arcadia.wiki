@@ -22,10 +22,10 @@ Está dividido en tres secciones: **indicadores numéricos; gráficas de evoluci
 
 * La gráficas de evolución vienen a complementar a los *% de Avance*. Es el mimso indicador pero cambiando de variable una está espresada en terminos monetarios (Euros) y la otra en tiempo.  El valor mínimo del gráfico muestra el valor teórico (el tiempo o los euros que deberiamos llevar consumidos) el valor central que es equivalente al área azul, es la cantidad que llevamos consumida de la magnitud. El número en color dorado representado también por una línea dorada es el valor planificado; y el máximo es la estimación calculada de lo que vamos a necesitar para ejecutar  el resto de las tareas que tenemos en el backlog. Es decir, el máximo de la gráfica nos indica el importe de tiempo o económico al que vamos a llegar si seguimos ejecutando a este ritmo.
 
-*Tabla 1: Resumen de jefes de proyecto
+* Tabla 1: Resumen de jefes de proyecto
 Esta tabla está formada por la selección de los nombres y fotografías de los jefes de proyecto y los indicadores de resumen calculados en PBI. Podemos ver el numero de proyectos vivos asiganados a cada JP, el coste planificado, el coste estimado para terminar la ejecución del proyecto y el gap entre ambas magnitudes.
 
-*Tabla 2: Resumen de los proyectos
+* Tabla 2: Resumen de los proyectos
 En esta tabla se agrupa la información por proyectos. Horas planificadas, horas consumidas, % Avance declarado y GAP de horas. A parte la primera columna en una clasificación ascendente de los proyectos. Esta variable enumera cada proyecto en un intervalo de 1 a el numero total de proyectos en función a un parámetro que podemos seleccionar a través del desplegable encima de la tabla. 
 Al seleccionar una u otra magnitud ( "%Avance declarado" y "GAP de horas") se clasificarán los proyectos acorde a su estado con esa variable.
 
