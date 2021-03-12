@@ -1,3 +1,9 @@
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/63968211/110991210-a3a6e180-8374-11eb-83b8-2e4a50418adc.gif" />
+</p>
+
+
 Este es un ejemplo de un **cuadro de mando orientado a los KPI del área de operaciones** realizado con **PowerBI**. Búsca ser una herramienta de fácil utilización por parte de los interlocutores, por ello se ha definido su navegación en 3 niveles de granularidad. 
 Respecto al modelo de datos, indicar que es bastante simple. Está compuesto por una tabla de hechos, y algunas tablas de dimensiones. Concretamente es un excel que está en Sharepoint, pero al igual podría ser una tabla de CDS (Common Data Service), una base de datos operacional on un Datalake.
 
