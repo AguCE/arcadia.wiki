@@ -64,11 +64,13 @@ Como nuevos indicadores aparecen:
   <img src="https://user-images.githubusercontent.com/63968211/110958570-2156f700-834d-11eb-9135-3a1e762ec55b.jpg"/>
 </p>
 
-*d
-
-
-
+* La tabla de indicadores muestra para las variables tiempo y coste, los valores planificados, los consumos reales, el gap entre la  planificación y el consumo real, así como la estimación del esfuerzo que queda por hacer para finalizar todas las tareas, así como la estimación del coste total de horas y euros de finalizar la pila de trabajo.
 
 
 # Nivel 3: Detalle de Proyecto
+
+Al seleccionar un proyecto podremos ver el detalle del mismo. Podremos navegar a este nivel tanto desde el nivel general como desde el nivel de jefe de proyecto.
+
 ![CMJP_5](https://user-images.githubusercontent.com/63968211/110803589-a1169000-827f-11eb-8909-1f98646c46d9.jpg)
+
+En este nivel veremos la imagen del JP responsable del proyecto, el nombre del proyecto, su descripción. La mayoría de los indicadores, provienen de los otros niveles, y adicionalmente se incluye el una tabla con los trabajadores que forman parte del proyecto y el estado de las tareas que tienen asignadas.
