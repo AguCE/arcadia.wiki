@@ -3,8 +3,9 @@ Estas características hace que para las compañías que disponen de sistemas co
 
 # Objetivo y alcance
 Este cuadro de mando tiene como finalidad ser una herramienta operativa, es decir para el día a días, en la cual encontrar la información para llevar acabo la gestión de cobro. Por eso su diseño trata de ser lo más sencillo posible, no tienen filtros dentro del diseño y cuenta sólo 4 pantallas.
-A parte se incluyen dos tablas, una referente a las facturas pendiente de pago, y otra a las facturas pendientes de cobro, que se pueden exportar a excel, ya que son registros que se suelen solicitar y manipulara con bastante frecuencia.
+A parte se incluyen una serie de tablas,  para la exportación a excel, de los registros que se suelen solicitar y manipulara con bastante frecuencia.
 
+E
 
 
 <p align="center">
