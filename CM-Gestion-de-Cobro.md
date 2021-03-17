@@ -53,11 +53,11 @@ Por último, el gráfico de barras muestra el importe económico de los "Cobros 
 # Detalle Gestión de Cobro
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/63968211/111335481-b7a05b00-8674-11eb-8364-0c95994034b1.jpg" "Cobros" {width=800px height=400px} />
+  <img src="https://user-images.githubusercontent.com/63968211/111335481-b7a05b00-8674-11eb-8364-0c95994034b1.jpg" "Cobros" {width=800px height=500px} />
 </p>
 
 # Detalle Gestión de Pago
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/63968211/111335477-b66f2e00-8674-11eb-9548-19d1d8e5db99.jpg" "Pagos" {width=800px height=400px} />
+  <img src="https://user-images.githubusercontent.com/63968211/111335477-b66f2e00-8674-11eb-9548-19d1d8e5db99.jpg" "Pagos" {width=800px height=500px} />
 </p>
