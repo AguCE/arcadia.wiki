@@ -1,4 +1,4 @@
-# Welcome to the arcadia wiki!
+Welcome to the arcadia wiki!
 
 ## Cuadros de Mando
 * [Cuadro de Mando Getión de Operaciones ](https://github.com/AguCE/arcadia/wiki/CM-Operaciones)
