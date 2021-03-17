@@ -16,7 +16,7 @@ Insisto,**su finalidad no es hacer un análisis financiero** de rentabilidad, so
 Esta primer hoja trata de ser muy sintética, mostrando sólo los indicadores globales y permitiendo con este diseño su impresión en una única hoja
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/63968211/111335467-b4a56a80-8674-11eb-8c09-de558c92fc3e.jpg" "Gestion Vencimientos" {width=800px height=600px} />
+  <img src="https://user-images.githubusercontent.com/63968211/111335467-b4a56a80-8674-11eb-8c09-de558c92fc3e.jpg" "Gestion Vencimientos" {width=800px height=500px} />
 </p>
 
 responde a las siguiente preguntas de negocio:
