@@ -44,7 +44,7 @@ La segunda tabla,
 
 Por último, el gráfico de barras muestra el importe económico de los "Cobros Teóricos", "Cobros Pendientes", "Pagos teóricos" y "Pagos pendientes" agrupados por fecha.
 
-# Detalle de todos los vencimientos
+# Detalle de los vencimientos y su seguimiento
 
 Realmente esta ventana  aparece al pulsar sobre el botón de información  de la ventana de vencimientos, que está al lado de la primera tabla. Representa el nivel de granularidad más bajo ya que muestra el detalle de todos los registros casi igual a la tabla de datos del transaccional. 
 La finalidad es tener el detalle de todas y cada una de las facturas y poder realizar exportaciones a xls.
@@ -62,18 +62,47 @@ Las variables anteriores hacen referencia a métricas que o bien son del transac
 1. Son registros relacionados con los procesos de seguimiento del estado de cada factura. Es decir miden el número de comunicaciones con el tercero (cliente o proveedor) sobre cada factura; y además tiene una evaluación de si ese contacto fue positivo, neutro o negativo.
 2. Son registros que proceden de otra tabla totalmente distinta que es generada, en este caso por una aplicación de PowerApps.
 
-# Detalle Gestión de Cobro
-En esta página se muestra exclusivamente la información referente a las facturas de cobros. A diferencia de las ventanas anteriores si se incluye un filtro, a modo de selección de rango de fechas que determina el periodo de tiempo.
+# Detalle Gestión
+
+En esta página se muestra por separado la información referente a las facturas de cobros o las facturas de pagos. **A través del botón que hay debajo del título, decidimos si queremos ver cobros o los pagos**. Es decir el botón seleccionará el subconjuntos de datos (cobros o pagos) que muestra la pantalla.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/63968211/111335481-b7a05b00-8674-11eb-8364-0c95994034b1.jpg" "Cobros"  />
+  <img src="https://user-images.githubusercontent.com/63968211/111768766-a344a400-88a8-11eb-973a-0c6a3bfb5ae8.jpg" "Cobros"  />
 </p>
 
-Esta página de detalle muestra  por un lado dos indicadores generales, independientes al filtro de tiempo, que son los "Pendientes de Cobro" y los "Pendientes de cobro vencido". Estos datos permanecen estáticos a diferencia del resto de indicadores de esta página que se calculan  para el periodo seleccionado.  Por lo tanto los indicadores sobre "Vencimientos", "Cobros", "Pendientes de Cobro", "Pendientes de Cobro Vencido", "%VPC"; el gráfico setorial y la tabla de detalle, se calculan en función del rango del tiempo. 
+A diferencia de las ventanas anteriores si se incluye **un filtro dentro su diseño**. En la parte inferior izquierda encontramos un **selector de rango de fechas** que determina el periodo de tiempo que va a tener en cuenta parte de los indicadores de la pantalla.
+
+Realmente, esta página está dividida en **dos secciones**. Por un lado dos **indicadores generales, independientes al filtro de tiempo**, que son los "Pendientes de Cobro" y los "Pendientes de cobro vencido", y los **indicadores de periodo**. Estos indicadores permanecen inmutables al periodo seleccionado, por lo que nos están mostrando la totalidad de facturas pendientes de cobro, y pendientes vencidas.
+
+Por lo tanto los indicadores sobre "**Vencimientos**", "**Cobros**", "**Pendientes de Cobro**", "**Pendientes de Cobro Vencido**", "**%VPC**"; el gráfico setorial y la tabla de detalle, se calculan en función del rango del tiempo. Es decir, este **segundo grupo se calcula a partir del rango de fechas seleccionado**. 
+
+### ¿Cómo interpretamos los indicadores de periodo?
+Al principio puede ser un poco complejo de interpretar, por ello **vamos a analizar el ejemplo de la imagen**. Como podemos ver el rango de fechas seleccionado es desde 01/6/2020 a 8/08/2021. 
+El primer indicador es sobre el vencimiento (6.12M €), es decir que nos indica el importe económico de facturas de ingresos (a clientes) que tiene fechas de vencimientos dentro del periodo 01/6/2020 a 8/08/2021.**Toda factura que tenga fecha de vencimiento anterior al 01/6/2020 o posterior del 8/08/2021, están excluidas**.  De ese importe de vencimientos, los siguientes indicadores nos especifican que 3.39 M € están cobrados; 2.73 M€ están pendientes de cobro (6.12 - 3.39 =2.73), y de esos pendientes de cobro, 44,66% (%VPC) está vencido, 2.46 M €.
+Por lo tanto, el rango de fechas nos determina la bolsa de facturas cuyo vencimiento cae dentro del periodo seleccionado.
 
 
-# Detalle Gestión de Pago
+## Detalle Gestión de Pago
+
+Al pulsar sobre el botón de selección, la pantalla pasa a mostrarnos las información de los gastos, es decir las facturas de proveedores. Como se puede observar tiene la misma estructura, pero en vez de hablar de pendiente de cobro, la base es lo pendiente de pago.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/63968211/111335477-b66f2e00-8674-11eb-9548-19d1d8e5db99.jpg" "Pagos"/>
+  <img src="https://user-images.githubusercontent.com/63968211/111768448-3b8e5900-88a8-11eb-84fc-01e72390689c.jpg" "Pagos"/>
 </p>
+
+
+# ¿Qué aporta este cuadro de mando?
+
+* **Versatilidad** 
+
+Principalmente, es bastante versátil, y **el origen de datos puede ser una tabla de base de datos** transaccional (SQL, CDS...) **o una simple hoja de cálculo** estándar con los campos habituales en el seguimiento de la gestión de cobro, ya que las cálculos están dentro del modelo de datos de PowerBi. Esto supone, una penalización en el rendimiento, pero que **la complejidad de los cálculos sea realizada por la herramienta ahorrando mucho tiempo en la generación de informes** que lo reinvertimos en las tareas de seguimiento.
+
+* **Usabilidad**
+
+Es un cuadro con un **alcance operativo**, **para el día a día**. No busca que los usuarios sean expertos analista que jueguen con segmentaciones y filtros del cuadro de mando para obtener conclusiones después de horas de análisis. Todo lo contrario. La finalidad es mostrar pocos indicadores, robustos, y tener una lectura multinivel al permitir o quedarnos en la visión superior de datos agregados, o bajar a nivel de facturas. Por ello tiene pocas pantallas y pocos filtros.
+
+Si se cuenta con PowerBI services, **diariamente el cuadro de mando manda un mail con el pdf de la hoja de vencimientos**, por lo que el responsable de tesorería cada mañana tiene en su bandeja los datos actualizados.
+
+* **El uso de la variable tiempo**
+
+Este tercer punto, está muy ligado a la usabilidad, y puede que sea el aspecto desde el punto de vista tecnológico más interesante. El tiempo es un concepto complejo y a veces ambiguo. Este CM trata de manera multivariante el tiempo, por lo tanto **los indicadores juegan con las diferentes fechas relacionadas con cada factura**, y así respondemos a las pregunta de negocio de una manera más natural.
