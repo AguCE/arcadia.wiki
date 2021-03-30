@@ -60,7 +60,11 @@ Analizando la tabla vemos que las filas hacen referencia a las facturas y como a
 
 Las variables anteriores hacen referencia a métricas que o bien son del transacional, o lo hemos calculado con el ELT, y muy vinculadas a los metadatos propios de la factura.  Las dos últimas columnas de la tabla (Seguimiento, y VectorS) son especialmente interesantes por dos motivos:
 1. Son registros relacionados con los procesos de seguimiento del estado de cada factura. Es decir miden el número de comunicaciones con el tercero (cliente o proveedor) sobre cada factura; y además tiene una evaluación de si ese contacto fue positivo, neutro o negativo.
-2. Son registros que proceden de otra tabla totalmente distinta que es generada, en este caso por una aplicación de PowerApps.
+2. Son registros que proceden de otra tabla totalmente distinta que es generada, en este caso por la siguient aplicación de PowerApps.
+
+![APP_GC](https://user-images.githubusercontent.com/63968211/113021628-12ad7400-9184-11eb-86a6-e6c4cb4d9440.jpg)
+
+A través de esta app, cuando el personal técnico, está haciendo la gestión de cobro, registra los datos del feedback dado por el interlocutor del cliente, y procede a una valoración de 1 a 3 estrellas.
 
 # Detalle Gestión
 
