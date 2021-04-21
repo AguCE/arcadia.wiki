@@ -94,6 +94,15 @@ Al pulsar sobre el botón de selección, la pantalla pasa a mostrarnos las infor
   <img src="https://user-images.githubusercontent.com/63968211/111768448-3b8e5900-88a8-11eb-84fc-01e72390689c.jpg" "Pagos"/>
 </p>
 
+## Inclusión de asistente virtual
+
+Aprovechando PowerVirtual Agent podemos montar un bot que nos pueda responder a preguntas sobre el caso de negocio, por ejemplo ¿En qué estado se encuentra la facturación?" 
+
+El bot, nos va a indicar que le especifiquemos qué dato en concreto queremos conocer: el volumen de la facturación cobrada, pendiente o pagada. Al seleccionar una de las opciones se encargará de calcular el importe del estado seleccionado. 
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/63968211/115523405-52501300-a28d-11eb-90b2-c6aa5fb14f90.gif" "Pagos"/>
+</p>
 
 # ¿Qué aporta este cuadro de mando?
 
@@ -110,3 +119,9 @@ Si se cuenta con PowerBI services, **diariamente el cuadro de mando manda un mai
 * **El uso de la variable tiempo**
 
 Este tercer punto, está muy ligado a la usabilidad, y puede que sea el aspecto desde el punto de vista tecnológico más interesante. El tiempo es un concepto complejo y a veces ambiguo. Este CM trata de manera multivariante el tiempo, por lo tanto **los indicadores juegan con las diferentes fechas relacionadas con cada factura**, y así respondemos a las pregunta de negocio de una manera más natural.
+
+* **Integración con app y bot**
+
+Al integrar dentro de la solución una app diseñada para factilitar tanto la gestión de cobro, cómo el alta de nuevas facturas, facilitamos a los técnicos la actualización de los datos que alimentan el cuadro de mando. 
+
+Por otro lado la inclusión de un bot, nos permite que aparte de tener el cuadro de mando online, el envío diario de un email con el pdf de las principales métricas, que podamos en cualquier momento preguntar a nuestro asistente virtual por el estado de la facturación utilizando lenguaje natural.  
