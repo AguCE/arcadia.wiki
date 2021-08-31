@@ -1,6 +1,8 @@
 La **gestión de cobros y pagos** siempre es una **tarea tediosa** en todas las empresas y que además cada organización tiene **criterios de presentar la información de manera muy específica**. 
 Estas características hace que para las compañías que disponen de sistemas como ERP o herramientas de contabilidad, la forma de estructurar los registros no suele acomodarse a sus necesidades. En muchas ocasiones volvemos a la utilización de excel para hacer informes con una periodicidad diaria, semanal, que nos consumen al final del mes muchas horas en tratamiento de datos. Por ello las herramientas de BI como PowerBI es una buena opción para generar los indicadores que muestren la información adecuada.
 
+### Nota*: utilice la aplicación para PowerBI Service de este cuadro ([link](https://digitalizacionparadummies.com/recursos/powerbi-cm-seguimiento-facturas))
+
 # Objetivo y alcance
 Este cuadro de mando tiene como finalidad ser una **herramienta** operativa, es decir** para el día a día**, en la cual vamos a encontrar la información para llevar acabo la gestión de cobro. Por eso su diseño trata de ser lo más sencillo posible, no tienen filtros dentro del diseño (sí en el panel de filtros) y cuenta sólo 4 pantallas.
 A parte se incluyen una serie de tablas,  para la exportación a excel, de los registros que se suelen solicitar y manipulara con bastante frecuencia.
